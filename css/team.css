@@ -2,6 +2,10 @@
   background-color: #f4f4fd;
 }
 
+.team-wrapper {
+  padding: 0 12px;
+}
+
 .team-item {
   background-color: #fff;
 }
@@ -18,12 +22,13 @@
 
 .team-list {
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  gap: 72px;
 }
 
 .team-item {
   background-color: #fff;
-  width: calc((100% - 72px) / 4);
+  width: 100%;
   border-radius: 0 0 4px 4px;
 
   box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08),
@@ -74,4 +79,40 @@
 .team-social-icon-wrapper:hover,
 .team-social-icon-wrapper:focus {
   background-color: #404bbf;
+}
+
+@media screen and (min-width: 768px) {
+  .team-wrapper {
+    padding: 0 92px;
+  }
+
+  .team-list {
+    gap: 64px 24px;
+  }
+
+  .team-item {
+    width: calc((100% - 24px) / 2);
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .team-wrapper {
+    padding: 0;
+  }
+  .team-list {
+    gap: 24px;
+  }
+
+  .team-item {
+    background-color: #fff;
+    width: calc((100% - 72px) / 4);
+    border-radius: 0 0 4px 4px;
+
+    box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08),
+      0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
+  }
+
+  .team-item-description {
+    padding: 32px 16px;
+  }
 }

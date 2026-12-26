@@ -1,6 +1,3 @@
-.portfolio {
-}
-
 .portfolio-headline {
   font-weight: 700;
   font-size: 36px;
@@ -14,11 +11,11 @@
 .portfolio-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 48px 24px;
+  gap: 48px;
 }
 
 .portfolio-item {
-  width: calc((100% - 48px) / 3);
+  width: 100%;
   background-color: #fff;
   transition: box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -77,5 +74,22 @@
   margin-bottom: 8px;
 }
 
-.portfolio-text {
+@media screen and (min-width: 768px) {
+  .portfolio-list {
+    gap: 72px 24px;
+  }
+
+  .portfolio-item {
+    width: calc((100% - 24px) / 2);
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .portfolio-list {
+    gap: 48px 24px;
+  }
+
+  .portfolio-item {
+    width: calc((100% - 48px) / 3);
+  }
 }

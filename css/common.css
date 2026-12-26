@@ -12,9 +12,9 @@ body {
 }
 
 .container {
-  max-width: 1158px;
+  max-width: 320px;
   margin: 0 auto;
-  padding: 0px 15px;
+  padding: 0px 16px;
 }
 
 main {
@@ -22,7 +22,7 @@ main {
 }
 
 section {
-  padding: 120px 0px;
+  padding: 96px 0px;
 }
 
 h1,
@@ -61,6 +61,7 @@ button {
   border: none;
   cursor: pointer;
   color: currentColor;
+  padding: 0;
 }
 
 input {
@@ -89,4 +90,21 @@ img {
   clip: rect(0 0 0 0);
   clip-path: inset(100%);
   margin: -1px;
+}
+
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .container {
+    max-width: 1158px;
+    padding: 0px 15px;
+  }
+
+  section {
+    padding: 120px 0;
+  }
 }

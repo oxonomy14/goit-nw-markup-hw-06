@@ -48,19 +48,26 @@
               </li>
             </ul>
           </address>
+          <button class="burger-btn js-open-menu" type="button">
+            <svg class="burger-icon" width="24" height="24">
+              <use href="./images/icons.svg#icon-menu-mobile"></use>
+            </svg>
+          </button>
         </div>
       </div>
     </header>
     <main>
-      <section id="hero" class="hero">
+      <!--  <section id="hero" class="hero">
         <div class="container">
           <div class="hero-wrapper">
             <h1 class="hero-title">Effective Solutions for Your Business</h1>
-            <button class="hero-button" type="button">Order Service</button>
+            <button class="hero-button" type="button" data-modal-open>
+              Order Service
+            </button>
           </div>
         </div>
-      </section>
-      <section id="features" class="features">
+      </section> -->
+      <!--   <section id="features" class="features">
         <div class="container">
           <h2 class="sr-only">Our Features</h2>
           <ul class="features-list">
@@ -134,8 +141,8 @@
             </li>
           </ul>
         </div>
-      </section>
-      <section id="team" class="team">
+      </section> -->
+      <!--   <section id="team" class="team">
         <div class="container">
           <h2 class="team-headline">Our Team</h2>
           <ul class="team-list">
@@ -485,8 +492,8 @@
             </li>
           </ul>
         </div>
-      </section>
-      <section id="portfolio" class="portfolio">
+      </section> -->
+      <!--   <section id="portfolio" class="portfolio">
         <div class="container">
           <h2 class="portfolio-headline">Our Portfolio</h2>
           <ul class="portfolio-list">
@@ -620,9 +627,9 @@
             </li>
           </ul>
         </div>
-      </section>
+      </section> -->
     </main>
-    <footer id="footer" class="footer">
+    <!--  <footer id="footer" class="footer">
       <div class="container">
         <div class="footer-wrapper">
           <div class="footer-logo-wrapper">
@@ -732,13 +739,127 @@
           </div>
         </div>
       </div>
-    </footer>
-    <div class="modal-overlay is-open" id="modal">
+    </footer> -->
+    <div class="modal-overlay-menumobile js-menu-container">
+      <div class="modal-menumobile">
+        <button class="modal-menumobile-btn-close js-close-menu" type="button">
+          <svg class="modal-menumobile-btn-icon-close" width="8" height="8">
+            <use href="./images/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+        <nav class="nav-menumobile">
+          <ul class="nav-menumobile-list">
+            <li class="nav-menumobile-item">
+              <a class="nav-menumobile-link active" href="#features"
+                >Features</a
+              >
+            </li>
+            <li class="nav-menumobile-item">
+              <a class="nav-menumobile-link mobile-modal-link" href="#team"
+                >Team</a
+              >
+            </li>
+            <li class="nav-menumobile-item">
+              <a class="nav-menumobile-link" href="#portfolio">Portfolio</a>
+            </li>
+          </ul>
+        </nav>
+        <address class="address-menumobile">
+          <ul class="address-menumobile-list">
+            <li class="address-menumobile-item">
+              <a
+                class="address-menumobile-link active-page-mobilemenu"
+                href="tel:+110001111111"
+                >+11 (000) 111-11-11</a
+              >
+            </li>
+            <li class="address-menumobile-item">
+              <a
+                class="address-menumobile-link"
+                href="mailto:info@devstudio.com"
+                >info@devstudio.com</a
+              >
+            </li>
+          </ul>
+        </address>
+        <div class="menumobile-socialbox">
+          <ul class="menumobile-socialbox-list">
+            <li class="menumobile-socialbox-item">
+              <a
+                class="menumobile-socialbox-item-link"
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="menumobile-socialbox-svg-icon"
+                  width="24"
+                  height="24"
+                >
+                  <use href="./images/icons.svg#icon-instagramm"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="menumobile-socialbox-item">
+              <a
+                class="menumobile-socialbox-item-link"
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="menumobile-socialbox-svg-icon"
+                  width="24"
+                  height="24"
+                >
+                  <use href="./images/icons.svg#icon-X"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="menumobile-socialbox-item">
+              <a
+                class="menumobile-socialbox-item-link"
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="menumobile-socialbox-svg-icon"
+                  width="24"
+                  height="24"
+                >
+                  <use href="./images/icons.svg#icon-facebook"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="menumobile-socialbox-item">
+              <a
+                class="menumobile-socialbox-item-link"
+                href=""
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="menumobile-socialbox-svg-icon"
+                  width="24"
+                  height="24"
+                >
+                  <use href="./images/icons.svg#icon-in"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="modal" data-modal>
       <div class="modal">
         <button
           class="modal-icon-close-wrapper"
           type="button"
           aria-label="Close modal"
+          data-modal-close
         >
           <svg class="modal-icon-close" width="8" height="8" aria-hidden="true">
             <use href="./images/icons.svg#icon-close"></use>
@@ -855,5 +976,14 @@
         </form>
       </div>
     </div>
+    <script src="./js/modal.js" type="module"></script>
+    <script src="./js/menu.js" type="module"></script>
+
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/body-scroll-lock/3.1.5/bodyScrollLock.min.js"
+      integrity="sha512-HowizSDbQl7UPEAsPnvJHlQsnBmU2YMrv7KkTBulTLEGz9chfBoWYyZJL+MUO6p/yBuuMO/8jI7O29YRZ2uBlA=="
+      crossorigin="anonymous"
+    ></script>
   </body>
 </html>

@@ -1,0 +1,92 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #434455;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  background-color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 1158px;
+  margin: 0 auto;
+  padding: 0px 15px;
+}
+
+main {
+  flex-grow: 1;
+}
+
+section {
+  padding: 120px 0px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+}
+
+p {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  font-family: inherit;
+  font-style: normal;
+  text-decoration: none;
+  cursor: pointer;
+  color: currentColor;
+}
+
+button {
+  font-family: inherit;
+  font-style: normal;
+  border: none;
+  cursor: pointer;
+  color: currentColor;
+}
+
+input {
+  font-family: inherit;
+  background-color: inherit;
+}
+
+textarea {
+  font-family: inherit;
+  background-color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.sr-only {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(100%);
+  margin: -1px;
+}

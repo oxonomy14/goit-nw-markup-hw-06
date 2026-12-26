@@ -1,15 +1,15 @@
 .footer {
   background: #2e2f42;
-  padding: 100px 0px;
+  padding: 96px 0px;
 }
 
 .footer-wrapper {
   display: flex;
-  flex-direction: row;
+  flex-wrap: wrap;
 }
 
 .footer-logo-wrapper {
-  margin-right: 120px;
+  margin-right: 24px;
 }
 
 .footer-logo {
@@ -21,7 +21,9 @@
   text-transform: uppercase;
   color: #f4f4fd;
   display: inline-block;
+  text-align: center;
   margin-bottom: 16px;
+  width: 100%;
 }
 
 .footer-logo span {
@@ -29,19 +31,20 @@
 }
 
 .footer-text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
   color: #f4f4fd;
-  width: 264px;
+  width: 100%;
+  max-width: 288px;
 
-  max-width: 264px;
+  margin-bottom: 72px;
 }
 
 .footer-social-wrapper {
-  /*   margin-right: 83px; */
-}
-
-.footer-social-list {
-  display: flex;
-  gap: 16px;
+  margin-bottom: 72px;
+  width: 100%;
 }
 
 .footer-social-title {
@@ -50,7 +53,14 @@
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #fff;
+  text-align: center;
   margin-bottom: 16px;
+}
+
+.footer-social-list {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
 }
 
 .footer-social-icon-wrapper {
@@ -75,10 +85,6 @@
   background-color: #31d0aa;
 }
 
-.footer-subscribe-wrapper {
-  margin-left: auto;
-}
-
 .footer-subscribe-title {
   font-weight: 500;
   font-size: 16px;
@@ -86,19 +92,22 @@
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #fff;
+  text-align: center;
   margin-bottom: 16px;
 }
 
 .footer-subscribe-form {
   display: flex;
-  gap: 24px;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
 }
 
 .footer-subscribe-email {
   border: 1px solid #fff;
   border-radius: 4px;
   padding: 12px 16px;
-  width: 264px;
+  width: 288px;
   height: 40px;
   background-color: transparent;
   font-family: inherit;
@@ -130,6 +139,7 @@
   align-items: center;
   border-radius: 4px;
   padding: 8px 24px;
+  max-width: 165px;
   background-color: #4d5ae5;
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -152,4 +162,65 @@
 .footer-subscribe-btn:hover,
 .footer-subscribe-btn:focus {
   background-color: #31d0aa;
+}
+
+@media screen and (min-width: 768px) {
+  .footer-logo {
+    text-align: left;
+  }
+
+  .footer-text {
+    max-width: 264px;
+
+    margin-bottom: 72px;
+  }
+
+  .footer-social-wrapper {
+    margin-bottom: 0px;
+    width: 208px;
+  }
+
+  .footer-social-title {
+    text-align: left;
+  }
+
+  .footer-subscribe-title {
+    text-align: left;
+  }
+
+  .footer-social-list {
+    justify-content: flex-start;
+  }
+
+  .footer-subscribe-form {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .footer-subscribe-email {
+    width: 264px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .footer {
+    padding: 100px 0px;
+  }
+
+  .footer-wrapper {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .footer-logo-wrapper {
+    margin-right: 120px;
+  }
+
+  .footer-text {
+    max-width: 264px;
+  }
+
+  .footer-subscribe-wrapper {
+    margin-left: auto;
+  }
 }

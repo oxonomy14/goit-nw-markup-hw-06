@@ -24,12 +24,11 @@
 
 .modal {
   position: relative;
-  padding: 20px;
   border-radius: 4px;
-  padding: 72px 24px 24px;
-  max-width: 408px;
+  padding: 72px 16px 24px;
+  max-width: 288px;
   width: 100%;
-  min-height: 582px;
+  min-height: 619px;
   overflow-y: auto;
   box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.14), 0 1px 3px 0 rgba(0, 0, 0, 0.12),
     0 2px 1px 0 rgba(0, 0, 0, 0.2);
@@ -102,7 +101,7 @@
 .modal-form-input {
   border: 1px solid rgba(46, 47, 66, 0.4);
   border-radius: 4px;
-  padding: 8px 38px;
+  padding: 11px 38px;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
@@ -195,13 +194,18 @@
   white-space: nowrap;
 }
 
+.modal-form-label-agree {
+  display: flex;
+  align-items: center;
+}
+
 .modal-form-agree-custom {
   display: inline-flex;
   justify-content: center;
   align-items: center;
 
-  width: 16px;
-  height: 16px;
+  width: 14px;
+  height: 14px;
 
   border: 1px solid rgba(46, 47, 66, 0.4);
   border-radius: 2px;
@@ -271,4 +275,30 @@
 .modal-form-btn:hover,
 .modal-form-btn:focus {
   background-color: #404bbf;
+}
+
+@media screen and (min-width: 768px) {
+  .modal {
+    padding: 72px 24px 24px;
+    max-width: 408px;
+
+    min-height: 582px;
+  }
+
+  .modal-form-input {
+    padding: 8px 38px;
+  }
+
+  .modal-form-agree-custom {
+    width: 16px;
+    height: 16px;
+  }
+
+  .modal-form-icon-check {
+    width: 10px;
+    height: 8px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
 }

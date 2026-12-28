@@ -2,14 +2,6 @@
   background-color: #f4f4fd;
 }
 
-.team-wrapper {
-  padding: 0 12px;
-}
-
-.team-item {
-  background-color: #fff;
-}
-
 .team-headline {
   font-weight: 700;
   font-size: 36px;
@@ -24,6 +16,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 72px;
+  margin: 0 12px;
 }
 
 .team-item {
@@ -82,12 +75,9 @@
 }
 
 @media screen and (min-width: 768px) {
-  .team-wrapper {
-    padding: 0 92px;
-  }
-
   .team-list {
     gap: 64px 24px;
+    margin: 0 92px;
   }
 
   .team-item {
@@ -96,11 +86,9 @@
 }
 
 @media screen and (min-width: 1158px) {
-  .team-wrapper {
-    padding: 0;
-  }
   .team-list {
     gap: 24px;
+    margin: 0;
   }
 
   .team-item {

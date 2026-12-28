@@ -3,7 +3,7 @@
   padding: 96px 0px;
 }
 
-.footer-wrapper {
+.footer > .container {
   display: flex;
   flex-wrap: wrap;
 }
@@ -165,8 +165,10 @@
 }
 
 @media screen and (min-width: 768px) {
-  .footer-wrapper {
-    padding: 0px 108px;
+  .footer > .container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 108px;
   }
 
   .footer-logo {
@@ -211,10 +213,10 @@
     padding: 100px 0px;
   }
 
-  .footer-wrapper {
+  .footer > .container {
     display: flex;
-    flex-direction: row;
-    padding: 0;
+    flex-wrap: nowrap;
+    padding: 0 15px;
   }
 
   .footer-logo-wrapper {
